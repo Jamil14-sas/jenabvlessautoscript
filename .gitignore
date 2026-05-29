@@ -1,0 +1,28 @@
+# Local/generated artifacts
+__pycache__/
+*.pyc
+xray-configs/
+.xray-menu.conf
+
+# Home-directory files that are not part of this project
+.bash*
+.profile
+.ssh/
+.codex/
+.claude/
+.local/
+.sudo_as_admin_successful
+
+# Agent/dev-only files
+AGENTS.md
+CLAUDE.md
+LEAN-CTX.md
+codex-code-reviewer-skill/
+
+# Unrelated local checkout; do not publish with xrayautoscript
+rtk/
+
+# Secrets and deployed state
+*.env
+*.pem
+*.key
